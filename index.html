@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeindy Noguera | Portafolio Técnico &amp; Ingeniería en Sistemas</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Inter & Cinzel for Hogwarts-esque elegant headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-gold selection:text-navy-dark relative">
+
+    <!-- Ambient Background Glows -->
+    <div class="fixed inset-0 pointer-events-none ambient-glow z-0"></div>
+    <div class="fixed -top-40 -left-40 w-96 h-96 bg-emerald/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="fixed top-1/3 -right-40 w-96 h-96 bg-burgundy/25 rounded-full blur-3xl pointer-events-none"></div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-navy-dark/90 backdrop-blur-md border-b border-gold/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#inicio" class="font-serif font-bold text-lg sm:text-xl tracking-wider gold-gradient-text flex items-center gap-2">
+                    <i class="fa-solid fa-laptop-code text-gold"></i> YN.DevTech
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#inicio" class="hover:text-gold transition-colors">Inicio</a>
+                    <a href="#habilidades" class="hover:text-gold transition-colors">Habilidades</a>
+                    <a href="#proyectos" class="hover:text-gold transition-colors">Demos en Video</a>
+                    <a href="#experiencia" class="hover:text-gold transition-colors">Experiencia</a>
+                    <a href="#educacion" class="hover:text-gold transition-colors">Educación</a>
+                </nav>
+
+                <a href="#contacto" class="hidden sm:inline-flex items-center px-4 py-2 border border-gold/80 text-xs font-serif font-semibold rounded-md text-gold hover:bg-gold hover:text-navy-dark transition-all duration-300 shadow-md">
+                    <i class="fa-solid fa-paper-plane mr-2"></i> Contactar
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir Menú" aria-expanded="false" class="md:hidden text-gray-300 hover:text-gold focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark/95 border-b border-gold/20 px-4 pt-2 pb-4 space-y-2 text-sm">
+            <a href="#inicio" class="mobile-link block px-3 py-2 rounded-md hover:bg-navy-light hover:text-gold">Inicio</a>
+            <a href="#habilidades" class="mobile-link block px-3 py-2 rounded-md hover:bg-navy-light hover:text-gold">Habilidades</a>
+            <a href="#proyectos" class="mobile-link block px-3 py-2 rounded-md hover:bg-navy-light hover:text-gold">Demos en Video</a>
+            <a href="#experiencia" class="mobile-link block px-3 py-2 rounded-md hover:bg-navy-light hover:text-gold">Experiencia</a>
+            <a href="#educacion" class="mobile-link block px-3 py-2 rounded-md hover:bg-navy-light hover:text-gold">Educación</a>
+            <a href="#contacto" class="mobile-link block px-3 py-2 text-center border border-gold text-gold rounded-md hover:bg-gold hover:text-navy-dark font-serif font-semibold">Contactar</a>
+        </div>
+    </header>
+
+    <main class="flex-grow z-10 relative">
+        <!-- Hero Section -->
+        <section id="inicio" class="py-16 md:py-24 px-4 max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 emerald-burgundy-badge rounded-full text-xs font-medium text-gold shadow-md">
+                    <i class="fa-solid fa-shield-halved text-gold"></i> Soporte Técnico Avanzado y Desarrollo Web
+                </div>
+                
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold tracking-tight text-white leading-tight">
+                    Yeindy Guadalupe <br>
+                    <span class="gold-gradient-text">Noguera Escalante</span>
+                </h1>
+                
+                <p class="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+                    <strong>TSU en Asistente Administrativo</strong> y estudiante avanzada de <strong>Ingeniería en Sistemas (UNEXCA)</strong>. Especializada en soporte técnico integral, optimización de hardware/software, arquitectura de datos y desarrollo de aplicaciones web orientadas a resolver necesidades organizacionales reales.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2">
+                    <a href="#proyectos" class="px-6 py-3 bg-gradient-to-r from-gold to-gold-light text-navy-dark font-serif font-bold rounded-lg shadow-lg hover:brightness-110 transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                        <i class="fa-solid fa-clapperboard"></i> Ver Demos en Video
+                    </a>
+                    
+                    <a href="#contacto" class="px-6 py-3 border border-gold/60 text-gold rounded-lg hover:bg-gold/10 transition-all flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-envelope"></i> Contactar
+                    </a>
+
+                    <div class="flex items-center gap-3 ml-0 sm:ml-2">
+                        <a href="https://github.com/YedyDevTech" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-full border border-slate-600 flex items-center justify-center hover:border-gold hover:text-gold transition-colors bg-navy-card/60">
+                            <i class="fa-brands fa-github text-lg"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/yeindy-g-noguera-escalante-b55215459" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-full border border-slate-600 flex items-center justify-center hover:border-gold hover:text-gold transition-colors bg-navy-card/60">
+                            <i class="fa-brands fa-linkedin-in text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Summary Card -->
+            <div class="w-full md:w-96 glass-card p-6 rounded-2xl relative overflow-hidden text-center md:text-left shadow-2xl">
+                <div class="w-20 h-20 mx-auto md:mx-0 rounded-2xl bg-gradient-to-br from-emerald to-burgundy border border-gold/40 flex items-center justify-center text-gold text-2xl font-serif font-bold mb-5 shadow-inner">
+                    YN
+                </div>
+
+                <h2 class="text-xl font-serif font-bold text-white mb-2">Resumen Profesional</h2>
+                
+                <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                        <span>Experiencia en pasantías y desarrollo de sistemas en IPASME (2023 - Presente).</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                        <span>Soporte Técnico Independiente en Hardware y Software (2017 - Presente).</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                        <span>Desarrolladora Web Frontend &amp; Diseñadora de Arquitectura de Datos.</span>
+                    </li>
+                </ul>
+
+                <div class="mt-6 pt-4 border-t border-slate-700/60 flex justify-between text-xs text-slate-400">
+                    <span><i class="fa-solid fa-location-dot text-gold mr-1"></i> Caracas, Venezuela</span>
+                    <span class="text-gold font-medium">Disponible</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades & Stack Técnico -->
+        <section id="habilidades" class="py-16 bg-navy-dark/60 border-y border-gold/15">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 space-y-2">
+                    <h2 class="text-3xl font-serif font-bold tracking-tight text-white">Competencias y Stack Técnico</h2>
+                    <p class="text-slate-400 text-sm max-w-xl mx-auto">Integración de soporte técnico, ingeniería de sistemas y gestión administrativa.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Card 1 -->
+                    <div class="glass-card p-6 rounded-xl space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-emerald/40 border border-emerald-light flex items-center justify-center text-gold text-xl">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3 class="text-lg font-serif font-semibold text-white">Soporte y Mantenimiento</h3>
+                        <ul class="text-xs sm:text-sm space-y-2 text-slate-300">
+                            <li>• Mantenimiento Preventivo / Correctivo</li>
+                            <li>• Diagnóstico Avanzado de Componentes</li>
+                            <li>• Ensamble y Optimización PC/Laptops</li>
+                            <li>• Recuperación de SO y Redes Intermedias</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="glass-card p-6 rounded-xl space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-burgundy/50 border border-burgundy-light flex items-center justify-center text-gold text-xl">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="text-lg font-serif font-semibold text-white">Desarrollo Web Frontend</h3>
+                        <ul class="text-xs sm:text-sm space-y-2 text-slate-300">
+                            <li>• HTML5, CSS3, JavaScript</li>
+                            <li>• Maquetación UI/UX Responsiva</li>
+                            <li>• Control de Acceso por Roles (RBAC)</li>
+                            <li>• Consumo de APIs &amp; Formulario Web</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="glass-card p-6 rounded-xl space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-emerald/40 border border-emerald-light flex items-center justify-center text-gold text-xl">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3 class="text-lg font-serif font-semibold text-white">Bases de Datos y Análisis</h3>
+                        <ul class="text-xs sm:text-sm space-y-2 text-slate-300">
+                            <li>• Modelado Relacional de Bases de Datos</li>
+                            <li>• Consultas SQL y Estructuración de Esquemas</li>
+                            <li>• Levantamiento de Requerimientos</li>
+                            <li>• Diagramación UML (Mermaid, Draw.io)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="glass-card p-6 rounded-xl space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-burgundy/50 border border-burgundy-light flex items-center justify-center text-gold text-xl">
+                            <i class="fa-solid fa-folder-tree"></i>
+                        </div>
+                        <h3 class="text-lg font-serif font-semibold text-white">Gestión y Metodologías</h3>
+                        <ul class="text-xs sm:text-sm space-y-2 text-slate-300">
+                            <li>• Gestión Administrativa Operativa</li>
+                            <li>• Estructura de Desglose de Trabajo (WBS/EDT)</li>
+                            <li>• Control de Inventarios por Código</li>
+                            <li>• Control de Versiones con Git/GitHub</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Desarrollos Web & Demos en Video -->
+        <section id="proyectos" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <div class="text-center mb-12 space-y-2">
+                <h2 class="text-3xl font-serif font-bold tracking-tight text-white">Desarrollos Web y Servicio Técnico</h2>
+                <p class="text-slate-400 text-sm mt-1">Recorridos visuales en video de las interfaces desarrolladas y servicios técnicos.</p>
+            </div>
+
+            <!-- Grid de Demos en Video (2 columnas en pantallas medianas/grandes para las 4 tarjetas) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Video 1: CAI IPASME -->
+                <article class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs px-2.5 py-1 bg-emerald/50 text-gold border border-gold/30 rounded-full font-medium">
+                                    IPASME (Trayecto III)
+                                </span>
+                                <i class="fa-solid fa-film text-gold"></i>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold text-white">Sistema Web de Control de Acceso Integral (CAI)</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Demo en video del módulo de registro, recepción y control de acceso de personal y visitantes en IPASME.
+                            </p>
+                        </div>
+
+                        <div class="px-6 pb-4">
+                            <video
+                                controls
+                                playsinline
+                                preload="metadata"
+                                class="w-full h-56 object-cover rounded-xl border border-gold/25 bg-navy-dark"
+                            >
+                                <source src="videos/demo-cai.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video HTML5.
+                            </video>
+                            <p class="text-[11px] text-slate-400 mt-2">
+                                <i class="fa-solid fa-circle-info text-gold/80 mr-1"></i> Archivo: <code class="text-gold">videos/demo-cai.mp4</code>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-1 space-y-3">
+                        <ul class="text-xs space-y-1 text-slate-300 border-t border-slate-700/70 pt-3">
+                            <li>• Registro de entradas/salidas y validación de permisos</li>
+                            <li>• Arquitectura de datos relacional y formularios web</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] text-slate-400">
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">HTML5/CSS3</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">JavaScript</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">SQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Video 2: Inventario Bienes Nacionales IPASME -->
+                <article class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs px-2.5 py-1 bg-burgundy/50 text-gold border border-gold/30 rounded-full font-medium">
+                                    IPASME (Trayecto II)
+                                </span>
+                                <i class="fa-solid fa-film text-gold"></i>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold text-white">Sistema Web de Inventario de Bienes Nacionales</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Demo en video del panel de consulta por código, distribución por pisos (10 niveles), registro de bienes y exportación.
+                            </p>
+                        </div>
+
+                        <div class="px-6 pb-4">
+                            <video
+                                controls
+                                playsinline
+                                preload="metadata"
+                                class="w-full h-56 object-cover rounded-xl border border-gold/25 bg-navy-dark"
+                            >
+                                <source src="videos/demo-bienes-nacionales.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video HTML5.
+                            </video>
+                            <p class="text-[11px] text-slate-400 mt-2">
+                                <i class="fa-solid fa-circle-info text-gold/80 mr-1"></i> Archivo: <code class="text-gold">videos/demo-bienes-nacionales.mp4</code>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-1 space-y-3">
+                        <ul class="text-xs space-y-1 text-slate-300 border-t border-slate-700/70 pt-3">
+                            <li>• Búsqueda por código, filtro por piso y bitácora de movimientos</li>
+                            <li>• Alta de bienes nacionales y reportes en PDF / Excel</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] text-slate-400">
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">HTML5/CSS3</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">JavaScript</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">Inventarios</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Video 3: Librería E-Commerce -->
+                <article class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs px-2.5 py-1 bg-emerald/50 text-gold border border-gold/30 rounded-full font-medium">
+                                    E-Commerce / RBAC
+                                </span>
+                                <i class="fa-solid fa-film text-gold"></i>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold text-white">Plataforma Web E-Commerce para Librería</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Demo en video del catálogo digital, flujo de compra y vistas diferenciadas por rol de cliente y administrador.
+                            </p>
+                        </div>
+
+                        <div class="px-6 pb-4">
+                            <video
+                                controls
+                                playsinline
+                                preload="metadata"
+                                class="w-full h-56 object-cover rounded-xl border border-gold/25 bg-navy-dark"
+                            >
+                                <source src="videos/demo-libreria.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video HTML5.
+                            </video>
+                            <p class="text-[11px] text-slate-400 mt-2">
+                                <i class="fa-solid fa-circle-info text-gold/80 mr-1"></i> Archivo: <code class="text-gold">videos/demo-librería.mp4</code>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-1 space-y-3">
+                        <ul class="text-xs space-y-1 text-slate-300 border-t border-slate-700/70 pt-3">
+                            <li>• Catálogo, carrito y control de acceso basado en roles (RBAC)</li>
+                            <li>• Gestión de stock, títulos y maquetación responsiva</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] text-slate-400">
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">HTML5/CSS3</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">JavaScript</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">Multi-Rol</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Video 4: Guía Interactiva de Desarrollo Web -->
+                <article class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 pb-4 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs px-2.5 py-1 bg-burgundy/50 text-gold border border-gold/30 rounded-full font-medium">
+                                    Creada 2021 · Actualizada 2026
+                                </span>
+                                <i class="fa-solid fa-film text-gold"></i>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold text-white">Guía Interactiva de Desarrollo Web</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Demo en video de la guía educativa desarrollada originalmente en 2021 y modernizada en 2026 para aprender HTML5, CSS3 y JavaScript vainilla.
+                            </p>
+                        </div>
+
+                        <div class="px-6 pb-4">
+                            <video
+                                controls
+                                playsinline
+                                preload="metadata"
+                                class="w-full h-56 object-cover rounded-xl border border-gold/25 bg-navy-dark"
+                            >
+                                <source src="videos/demo-guia-web.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video HTML5.
+                            </video>
+                            <p class="text-[11px] text-slate-400 mt-2">
+                                <i class="fa-solid fa-circle-info text-gold/80 mr-1"></i> Archivo: <code class="text-gold">videos/demo-guia-web.mp4</code>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-1 space-y-3">
+                        <ul class="text-xs space-y-1 text-slate-300 border-t border-slate-700/70 pt-3">
+                            <li>• Editor HTML en vivo, visualizador de Box Model, Flexbox y Grid</li>
+                            <li>• Simulador de Event Loop, mini apps en JS, quiz y tema claro/oscuro</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] text-slate-400">
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">HTML5/CSS3</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">JS Vainilla</span>
+                            <span class="px-2 py-0.5 bg-navy-dark rounded border border-slate-700">EdTech</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Soporte Técnico Especializado -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between md:col-span-2">
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs px-2.5 py-1 bg-burgundy/50 text-gold border border-gold/30 rounded-full font-medium">
+                                Servicio Técnico Independiente (2021 - Presente)
+                            </span>
+                            <i class="fa-solid fa-laptop-medical text-gold"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-serif font-bold text-white">Soporte Técnico Especializado en Hardware &amp; Software</h3>
+                        
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Servicio profesional integral para particulares y pequeños comercios en Caracas. Especializado en el diagnóstico riguroso, mantenimiento preventivo/correctivo y repotenciación de equipos de computación.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-xs">
+                            <div class="p-3 bg-navy-dark/60 rounded-lg border border-slate-700">
+                                <strong class="text-gold block mb-1">Mantenimiento de Hardware:</strong>
+                                Cambio de pasta térmica, limpieza profunda de disipación, instalación de memoria RAM y unidades SSD/NVMe.
+                            </div>
+                            <div class="p-3 bg-navy-dark/60 rounded-lg border border-slate-700">
+                                <strong class="text-gold block mb-1">Sistemas Operativos:</strong>
+                                Instalación limpia y optimización de Windows/Linux, eliminación de virus/malware y configuración de firmware/BIOS.
+                            </div>
+                            <div class="p-3 bg-navy-dark/60 rounded-lg border border-slate-700">
+                                <strong class="text-gold block mb-1">Asesoría de Componentes:</strong>
+                                Evaluación técnica para repotenciación con mejor relación costo-rendimiento según necesidad del cliente.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experiencia Laboral & Trayectos IPASME -->
+        <section id="experiencia" class="py-20 bg-navy-dark/60 border-y border-gold/15">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 space-y-2">
+                    <h2 class="text-3xl font-serif font-bold tracking-tight text-white">Experiencia Laboral y Trayectos IPASME</h2>
+                    <p class="text-slate-400 text-sm">Evolución en proyectos sociotecnológicos universitarios, soporte técnico e historia operativa.</p>
+                </div>
+
+                <div class="space-y-8 relative before:absolute before:inset-0 before:left-4 md:before:left-1/2 md:before:-ml-px before:w-0.5 before:bg-gold/30">
+                    
+                    <!-- Exp 1: IPASME Trayecto III -->
+                    <div class="relative flex items-start md:items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gold text-navy-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shadow-lg">
+                            <i class="fa-solid fa-shield-cat text-xs"></i>
+                        </div>
+                        
+                        <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl gold-border-left space-y-2">
+                            <span class="text-xs font-semibold text-gold">Proyecto Sociotecnológico UNEXCA | Trayecto III</span>
+                            <h3 class="text-lg font-serif font-bold text-white">IPASME (Sede Administrativa)</h3>
+                            <p class="text-xs text-slate-400">Sistema Web de Control de Acceso Integral (CAI)</p>
+                            <p class="text-xs sm:text-sm text-slate-300 pt-1">
+                                Levantamiento de información, diseño de arquitectura de datos relacional e implementación de la plataforma web para la recepción y control automatizado de personal y visitantes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Exp 2: IPASME Trayecto II -->
+                    <div class="relative flex items-start md:items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gold text-navy-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shadow-lg">
+                            <i class="fa-solid fa-boxes-stacked text-xs"></i>
+                        </div>
+                        
+                        <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl gold-border-left space-y-2">
+                            <span class="text-xs font-semibold text-gold">Proyecto Sociotecnológico UNEXCA | Trayecto II</span>
+                            <h3 class="text-lg font-serif font-bold text-white">IPASME (Sede Administrativa)</h3>
+                            <p class="text-xs text-slate-400">Sistema Web de Inventario de Bienes Nacionales</p>
+                            <p class="text-xs sm:text-sm text-slate-300 pt-1">
+                                Diagnóstico de necesidades e implementación de solución web informática para la gestión, clasificación por códigos y control de inventario de bienes nacionales del instituto.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Exp 3: IPASME Trayecto I -->
+                    <div class="relative flex items-start md:items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gold text-navy-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shadow-lg">
+                            <i class="fa-solid fa-screwdriver-wrench text-xs"></i>
+                        </div>
+                        
+                        <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl gold-border-left space-y-2">
+                            <span class="text-xs font-semibold text-gold">Proyecto Sociotecnológico UNEXCA | Trayecto I</span>
+                            <h3 class="text-lg font-serif font-bold text-white">IPASME (Sede Administrativa)</h3>
+                            <p class="text-xs text-slate-400">Infraestructura &amp; Soporte Técnico</p>
+                            <p class="text-xs sm:text-sm text-slate-300 pt-1">
+                                Mantenimiento preventivo y correctivo de hardware/software, diagnóstico de plataformas tecnológicas y atención técnica directa al personal de la institución.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Exp 4: Servicio Independiente -->
+                    <div class="relative flex items-start md:items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gold text-navy-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shadow-lg">
+                            <i class="fa-solid fa-wrench text-xs"></i>
+                        </div>
+                        
+                        <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl gold-border-left">
+                            <span class="text-xs font-semibold text-gold">2021 – Presente</span>
+                            <h3 class="text-lg font-serif font-bold text-white mt-1">Técnico de Soporte &amp; Mantenimiento</h3>
+                            <p class="text-xs text-slate-400 mb-2">Servicio Técnico Independiente | Caracas</p>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Diagnóstico, reparación, ensamblaje y mantenimiento de ordenadores y portátiles para clientes particulares y pequeños comercios.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Exp 5: Libert Cars Shop -->
+                    <div class="relative flex items-start md:items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gold text-navy-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shadow-lg">
+                            <i class="fa-solid fa-briefcase text-xs"></i>
+                        </div>
+                        
+                        <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl gold-border-left">
+                            <span class="text-xs font-semibold text-gold">2018 – 2023 (5 años + 6 meses pasantías)</span>
+                            <h3 class="text-lg font-serif font-bold text-white mt-1">Asistente Administrativa y Operativa</h3>
+                            <p class="text-xs text-slate-400 mb-2">Libert Cars Shop | Caracas</p>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Gestión de archivos, apoyo administrativo integral, atención al cliente y coordinación operativa tras completar período de pasantías organizacionales.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Exp 6: Torigallo -->
+                    <div class="relative flex items-start md:items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gold text-navy-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shadow-lg">
+                            <i class="fa-solid fa-cash-register text-xs"></i>
+                        </div>
+                        
+                        <div class="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl gold-border-left">
+                            <span class="text-xs font-semibold text-gold">2017 – 2018 (1 año 2 meses)</span>
+                            <h3 class="text-lg font-serif font-bold text-white mt-1">Cajera y Atención al Cliente</h3>
+                            <p class="text-xs text-slate-400 mb-2">Torigallo | Caracas</p>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                Procesamiento de transacciones en caja, arqueos, facturación y atención directa al público.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Educación -->
+        <section id="educacion" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 space-y-2">
+                <h2 class="text-3xl font-serif font-bold tracking-tight text-white">Educación y Formación</h2>
+                <p class="text-slate-400 text-sm">Títulos universitarios e ingeniería en curso.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Educacion 1 -->
+                <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-emerald/40 border border-gold/30 flex items-center justify-center text-gold text-2xl shrink-0">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs font-semibold text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/20">En Curso</span>
+                        <h3 class="text-lg font-serif font-bold text-white">Ingeniería en Informática</h3>
+                        <p class="text-xs sm:text-sm text-slate-300">Universidad Nacional Experimental de la Gran Caracas (UNEXCA)</p>
+                        <p class="text-xs text-slate-400">Desarrollo de proyectos sociotecnológicos, arquitectura de datos relacionales, diagramación e ingeniería de software.</p>
+                    </div>
+                </div>
+
+                <!-- Educacion 2 -->
+                <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-burgundy/50 border border-gold/30 flex items-center justify-center text-gold text-2xl shrink-0">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs font-semibold text-slate-300 bg-navy-light px-2.5 py-0.5 rounded border border-slate-600">Graduada</span>
+                        <h3 class="text-lg font-serif font-bold text-white">TSU en Asistente Administrativo</h3>
+                        <p class="text-xs sm:text-sm text-slate-300">Título Técnico Superior Universitario</p>
+                        <p class="text-xs text-slate-400">Optimización de procesos organizacionales, gestión de documentación formal y administración de operaciones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Banner -->
+        <section id="contacto" class="py-16 max-w-6xl mx-auto px-4">
+            <div class="grid items-center gap-8 rounded-2xl border border-gold/20 bg-navy-card/80 p-6 sm:p-8 md:grid-cols-[minmax(0,1fr)_auto]">
+                <div class="space-y-3">
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white">¿Deseas conectar para un proyecto o rol de TI?</h2>
+                    <p class="max-w-2xl text-xs sm:text-sm leading-relaxed text-slate-300">
+                        Estoy disponible para incorporarme en proyectos de desarrollo web frontend, análisis de datos, soporte técnico o gestión de infraestructura informática.
+                    </p>
+                </div>
+
+                <a href="mailto:yn.devtech@gmail.com" class="inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-6 py-3 text-center font-serif font-bold text-navy-dark transition-colors hover:bg-gold-light">
+                    <i class="fa-solid fa-paper-plane"></i> Enviar Mensaje Directo
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy-dark border-t border-gold/20 py-8 text-center text-xs text-slate-400 z-10 relative">
+        <div class="max-w-6xl mx-auto px-4 space-y-4">
+            <div class="flex justify-center space-x-6 text-base text-slate-300">
+                <a href="https://github.com/YedyDevTech" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-gold transition-colors"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/yeindy-g-noguera-escalante-b55215459" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-gold transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:yn.devtech@gmail.com" aria-label="Email" class="hover:text-gold transition-colors"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p>© <span id="current-year">2026</span> Yeindy Guadalupe Noguera Escalante. Caracas, Venezuela.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

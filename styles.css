@@ -1,0 +1,59 @@
+body {
+    background-color: #0B132B;
+    color: #F0F4F8;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-padding-top: 5rem;
+}
+
+.ambient-glow {
+    background: radial-gradient(circle at 50% 20%, rgba(27, 59, 43, 0.45) 0%, rgba(58, 14, 26, 0.35) 45%, rgba(11, 19, 43, 0) 70%);
+}
+
+.glass-card {
+    background: rgba(18, 28, 59, 0.65);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(197, 155, 78, 0.22);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+    border-color: rgba(230, 197, 135, 0.75);
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px -6px rgba(6, 11, 24, 0.8), 0 0 20px rgba(197, 155, 78, 0.2);
+}
+
+.gold-gradient-text {
+    background: linear-gradient(135deg, #FFF0CA 0%, #E6C587 40%, #C59B4E 80%, #9A7733 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.emerald-burgundy-badge {
+    background: linear-gradient(135deg, rgba(27, 59, 43, 0.8) 0%, rgba(58, 14, 26, 0.8) 100%);
+    border: 1px solid rgba(197, 155, 78, 0.35);
+}
+
+.gold-border-left {
+    border-left: 3px solid #C59B4E;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #060B18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C59B4E;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #E6C587;
+}
